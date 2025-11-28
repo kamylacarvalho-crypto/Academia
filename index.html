@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="icone.png">
+    <title>Site do Cliente</title>
+    <style> 
+   body, html {
+    margin: 0;
+    padding: 0;
+    height: 1500px;
+   }
+   
+   .parallax{
+    height: 800px;
+    background-image: url("Consultorias.jpg");
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+</style>
+    </head>
+    <body>
+        <div class="parallax">
+          <br><br>
+          </div>
+    <p><a href="consultoria.html">Consultoria Presencial e Online</a></p>
+    
+         <!-- Plugin VLibras -->
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+</body>
+</html>
